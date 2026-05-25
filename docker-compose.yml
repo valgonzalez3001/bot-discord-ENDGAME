@@ -1,0 +1,7 @@
+services:
+  discord-guia-bot:
+    build: .
+    image: discord-guia-bot:latest
+    env_file:
+      - .env
+    restart: unless-stopped
